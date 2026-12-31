@@ -20,7 +20,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: packaging/appimage/build.sh
       # upload first, so a failing start test still leaves the file to look at
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: appimage
           path: dist/*
@@ -43,7 +43,7 @@ jobs:
         run: |
           dnf install -y dist/*.noarch.rpm
           QT_QPA_PLATFORM=offscreen dcimdock --selftest
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: rpm
           path: dist/*.noarch.rpm
@@ -57,7 +57,7 @@ jobs:
           python-version: "3.12"
       - name: Build .exe
         run: packaging/windows/build.ps1
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: windows
           path: dist/*.exe
