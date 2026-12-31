@@ -1,2 +1,2 @@
-PySide6-Essentials>=6.8,<7
+PySide6-Essentials>=6.12.1,<7
 pillow-heif>=0.18,<2
