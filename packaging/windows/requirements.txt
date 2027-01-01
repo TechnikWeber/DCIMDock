@@ -1,4 +1,4 @@
 PySide6-Essentials>=6.12.1,<7
-pymobiledevice3>=9,<12
+pymobiledevice3>=11.84.0,<12
 pillow-heif>=1.9.0,<2
 pyinstaller>=6.10,<7
